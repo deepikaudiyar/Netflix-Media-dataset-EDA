@@ -1,0 +1,101 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Stranger Things,The Duffer Brothers,"Millie Bobby Brown, Finn Wolfhard, Winona Ryder",United States,2022-07-01,2022,TV-14,51 min,"Drama, Sci-Fi",A group of kids uncover supernatural secrets in their town.
+s2,TV Show,The Crown,Peter Morgan,"Claire Foy, Olivia Colman, Imelda Staunton",United Kingdom,2023-11-09,2023,TV-MA,58 min,Drama,A chronicle of the reign of Queen Elizabeth II.
+s3,Movie,Bird Box,Susanne Bier,"Sandra Bullock, Trevante Rhodes",United States,2018-12-21,2018,R,124 min,"Horror, Thriller",A mother and her children navigate a post-apocalyptic world blindfolded.
+s4,TV Show,Wednesday,Tim Burton,"Jenna Ortega, Catherine Zeta-Jones",United States,2022-11-23,2022,TV-14,45 min,"Comedy, Horror",Wednesday Addams navigates life at Nevermore Academy.
+s5,Movie,Extraction 2,Sam Hargrave,"Chris Hemsworth, Golshifteh Farahani",United States,2023-06-16,2023,R,123 min,Action,A black ops mercenary takes on a dangerous rescue mission.
+s6,TV Show,Money Heist,Alex Pina,"Ursula Corbero, Alvaro Morte",Spain,2021-09-03,2021,TV-MA,70 min,"Crime, Drama",A criminal mastermind plans the biggest heist in history.
+s7,Movie,The Irishman,Martin Scorsese,"Robert De Niro, Al Pacino, Joe Pesci",United States,2019-11-27,2019,R,210 min,"Crime, Drama",An aging hitman recalls his past in the mob.
+s8,TV Show,Ozark,Bill Dubuque,"Jason Bateman, Laura Linney",United States,2022-04-29,2022,TV-MA,60 min,"Crime, Drama",A financial advisor launders money for a drug cartel.
+s9,Movie,Glass Onion,Rian Johnson,"Daniel Craig, Edward Norton",United States,2022-12-23,2022,PG-13,139 min,"Mystery, Comedy",Detective Benoit Blanc investigates a murder among elites.
+s10,TV Show,Squid Game,Hwang Dong-hyuk,"Lee Jung-jae, Park Hae-soo",South Korea,2021-09-17,2021,TV-MA,60 min,"Drama, Thriller",Hundreds of cash-strapped players accept an invitation to compete in deadly games.
+s11,Movie,The Adam Project,Shawn Levy,"Ryan Reynolds, Walker Scobell",United States,2022-03-11,2022,PG-13,106 min,"Sci-Fi, Action",A time-traveling pilot teams up with his younger self.
+s12,TV Show,The Witcher,Lauren Schmidt Hissrich,"Henry Cavill, Anya Chalotra",United States,2023-06-29,2023,TV-MA,60 min,"Fantasy, Action",A solitary monster hunter struggles to find his place in a world.
+s13,Movie,Don't Look Up,Adam McKay,"Leonardo DiCaprio, Jennifer Lawrence",United States,2021-12-24,2021,R,138 min,"Comedy, Drama",Two astronomers try to warn humanity of an approaching comet.
+s14,TV Show,Bridgerton,Chris Van Dusen,"Phoebe Dynevor, Rege-Jean Page",United States,2022-03-25,2022,TV-MA,60 min,"Romance, Drama",Wealthy families compete for status in Regency-era London.
+s15,Movie,Red Notice,Rawson Marshall Thurber,"Dwayne Johnson, Ryan Reynolds, Gal Gadot",United States,2021-11-12,2021,PG-13,118 min,"Action, Comedy",An Interpol agent pursues the world's most wanted art thief.
+s16,TV Show,Lupin,George Kay,Omar Sy,France,2021-06-11,2021,TV-MA,50 min,"Crime, Thriller",A master thief sets out to avenge his father.
+s17,Movie,The Gray Man,Anthony and Joe Russo,"Ryan Gosling, Chris Evans",United States,2022-07-22,2022,PG-13,129 min,"Action, Thriller",A CIA mercenary becomes the target of a former colleague.
+s18,TV Show,You,Greg Berlanti,Penn Badgley,United States,2023-02-09,2023,TV-MA,50 min,"Crime, Drama",A bookstore manager becomes dangerously obsessed with women.
+s19,Movie,6 Underground,Michael Bay,"Ryan Reynolds, Melanie Laurent",United States,2019-12-13,2019,R,128 min,Action,Six individuals fake their deaths to take down a dictator.
+s20,TV Show,Dahmer - Monster: The Jeffrey Dahmer Story,"Ryan Murphy, Ian Brennan","Evan Peters, Niecy Nash",United States,2022-09-21,2022,TV-MA,60 min,"Crime, Drama",An exploration of the crimes of serial killer Jeffrey Dahmer.
+s21,Movie,Murder Mystery 2,Jeremy Garelick,"Adam Sandler, Jennifer Aniston",United States,2023-03-31,2023,PG-13,90 min,"Comedy, Mystery",A detective couple get embroiled in another murder mystery.
+s22,TV Show,The Umbrella Academy,Steve Blackman,"Elliot Page, Tom Hopper",United States,2022-06-22,2022,TV-14,60 min,"Sci-Fi, Drama",A dysfunctional family of superheroes works together to save the world.
+s23,Movie,Enola Holmes,Harry Bradbeer,"Millie Bobby Brown, Henry Cavill",United States,2020-09-23,2020,PG-13,123 min,"Mystery, Action",Sherlock Holmes' younger sister searches for her missing mother.
+s24,TV Show,Black Mirror,Charlie Brooker,Various,United Kingdom,2023-06-15,2023,TV-MA,60 min,"Sci-Fi, Drama","An anthology series exploring a dark, high-tech future."
+s25,Movie,The Old Guard,Gina Prince-Bythewood,"Charlize Theron, KiKi Layne",United States,2020-07-10,2020,R,125 min,"Action, Fantasy",A group of immortal mercenaries discover a new member.
+s26,TV Show,Sex Education,Laurie Nunn,"Asa Butterfield, Gillian Anderson",United Kingdom,2023-09-21,2023,TV-MA,55 min,"Comedy, Drama",A teenager starts an underground sex therapy clinic at school.
+s27,Movie,Triple Frontier,J.C. Chandor,"Ben Affleck, Oscar Isaac",United States,2019-03-13,2019,R,125 min,"Action, Drama",Former special forces operatives plan a heist in South America.
+s28,TV Show,Emily in Paris,Darren Star,Lily Collins,United States,2022-12-21,2022,TV-MA,30 min,"Comedy, Romance",An American woman moves to Paris for a marketing job.
+s29,Movie,Spenser Confidential,Peter Berg,"Mark Wahlberg, Winston Duke",United States,2020-03-06,2020,R,111 min,"Action, Comedy",An ex-cop and an aspiring fighter investigate a murder conspiracy.
+s30,TV Show,Cobra Kai,"Jon Hurwitz, Hayden Schlossberg","Ralph Macchio, William Zabka",United States,2021-12-31,2021,TV-14,30 min,"Action, Comedy",The rivalry between two karate students continues decades later.
+s31,Movie,The Platform,Galder Gaztelu-Urrutia,"Ivan Massague, Antonia San Juan",Spain,2020-03-20,2020,TV-MA,94 min,"Horror, Sci-Fi",Prisoners on different levels of a vertical structure fight for food.
+s32,TV Show,Narcos,Chris Brancato,"Wagner Moura, Boyd Holbrook",United States,2017-09-01,2017,TV-MA,50 min,"Crime, Drama",A chronicle of the rise and fall of drug kingpin Pablo Escobar.
+s33,Movie,Roma,Alfonso Cuaron,"Yalitza Aparicio, Marina de Tavira",Mexico,2018-12-14,2018,R,135 min,Drama,A year in the life of a domestic worker in 1970s Mexico City.
+s34,TV Show,The Sandman,"Neil Gaiman, David Goyer","Tom Sturridge, Gwendoline Christie",United States,2022-08-05,2022,TV-MA,50 min,"Fantasy, Drama",Dream of the Endless seeks to repair the damage caused by his imprisonment.
+s35,Movie,Da 5 Bloods,Spike Lee,"Delroy Lindo, Jonathan Majors",United States,2020-06-12,2020,R,154 min,"War, Drama",Four veterans return to Vietnam to recover the remains of their squad leader.
+s36,TV Show,Arcane,"Christian Linke, Alex Yee","Hailee Steinfeld, Ella Purnell",United States,2021-11-06,2021,TV-14,45 min,"Animation, Action",Two sisters fight on rival sides of a war between magical cities.
+s37,Movie,Marriage Story,Noah Baumbach,"Adam Driver, Scarlett Johansson",United States,2019-12-06,2019,R,137 min,Drama,A couple struggles through a painful divorce.
+s38,TV Show,Peaky Blinders,Steven Knight,"Cillian Murphy, Helen McCrory",United Kingdom,2022-06-03,2022,TV-MA,60 min,"Crime, Drama",A gangster family epic set in 1900s Birmingham.
+s39,Movie,Glass Onion: A Knives Out Mystery,Rian Johnson,"Daniel Craig, Janelle Monae",United States,2022-12-23,2022,PG-13,140 min,"Mystery, Comedy",Benoit Blanc investigates the death of a tech billionaire.
+s40,TV Show,Dark,"Baran bo Odar, Jantje Friese","Louis Hofmann, Lisa Vicari",Germany,2020-06-27,2020,TV-MA,60 min,"Sci-Fi, Mystery",Time travel connects generations through a mysterious cave.
+s41,Movie,To All the Boys I've Loved Before,Susan Johnson,"Lana Condor, Noah Centineo",United States,2018-08-17,2018,TV-14,100 min,"Romance, Comedy",A teen's secret love letters are accidentally sent out.
+s42,TV Show,Lucifer,Tom Kapinos,"Tom Ellis, Lauren German",United States,2021-09-10,2021,TV-14,45 min,"Fantasy, Crime",The Devil relocates to Los Angeles and becomes a consultant for the LAPD.
+s43,Movie,Bullet Train,David Leitch,"Brad Pitt, Joey King",United States,2022-08-05,2022,R,127 min,"Action, Comedy",Assassins on a train discover their missions are connected.
+s44,TV Show,Elite,"Carlos Montero, Dario Madrona","Itzan Escamilla, Maria Pedraza",Spain,2023-04-28,2023,TV-MA,50 min,"Drama, Crime",Wealthy students and working-class scholarship students clash at an elite school.
+s45,Movie,I Am Mother,Grant Sputore,"Clara Rugaard, Rose Byrne",Australia,2019-06-07,2019,TV-MA,113 min,"Sci-Fi, Thriller",A teenage girl raised by a robot questions everything she knows.
+s46,TV Show,Vikings: Valhalla,Jeb Stuart,"Sam Corlett, Frida Gustavsson",Canada,2022-01-25,2022,TV-MA,45 min,"Action, Drama",Follows the adventures of Norse legends in the 11th century.
+s47,Movie,Army of the Dead,Zack Snyder,"Dave Bautista, Ella Purnell",United States,2021-05-21,2021,R,148 min,"Horror, Action",A group of mercenaries undertake a heist in zombie-infested Las Vegas.
+s48,TV Show,Outer Banks,"Jonas Pate, Josh Pate, Shannon Burke","Chase Stokes, Madelyn Cline",United States,2023-02-23,2023,TV-MA,50 min,"Action, Drama",Teens search for a legendary treasure connected to a mystery.
+s49,Movie,The Two Popes,Fernando Meirelles,"Anthony Hopkins, Jonathan Pryce",United Kingdom,2019-12-20,2019,PG-13,125 min,"Drama, History",Pope Benedict XVI and the future Pope Francis discuss the future of the church.
+s50,TV Show,Mindhunter,Joe Penhall,"Jonathan Groff, Holt McCallany",United States,2019-08-16,2019,TV-MA,55 min,"Crime, Drama",FBI agents interview imprisoned serial killers to understand their psychology.
+s51,Movie,Tall Girl,Nzingha Stewart,"Ava Michelle, Griffin Gluck",United States,2019-09-13,2019,TV-14,101 min,"Comedy, Romance",A tall teenage girl navigates high school insecurities.
+s52,TV Show,Never Have I Ever,"Mindy Kaling, Lang Fisher",Maitreyi Ramakrishnan,United States,2023-06-08,2023,TV-14,30 min,"Comedy, Drama",An Indian-American teenager navigates high school and grief.
+s53,Movie,The Mitchells vs the Machines,Mike Rianda,"Abbi Jacobson, Danny McBride",United States,2021-04-30,2021,PG,114 min,"Animation, Comedy",A family road trip becomes the world's last hope against a robot uprising.
+s54,TV Show,Ginny & Georgia,Sarah Lampert,"Brianne Howey, Antonia Gentry",United States,2023-01-05,2023,TV-MA,50 min,"Comedy, Drama","A teen and her mother move to a small town, each hiding secrets."
+s55,Movie,Hustle,Jeremiah Zagar,"Adam Sandler, Juancho Hernangomez",United States,2022-06-08,2022,R,118 min,"Drama, Sports",A basketball scout discovers a phenomenal player overseas.
+s56,TV Show,Manifest,Jeff Rake,"Melissa Roxburgh, Josh Dallas",United States,2023-06-02,2023,TV-14,45 min,"Mystery, Drama","Passengers of a missing flight return five years later, unaged."
+s57,Movie,"Tick, Tick... Boom!",Lin-Manuel Miranda,"Andrew Garfield, Alexandra Shipp",United States,2021-11-19,2021,PG-13,121 min,"Drama, Musical",A composer struggles to finish his musical before turning 30.
+s58,TV Show,Heartstopper,Alice Oseman,"Kit Connor, Joe Locke",United Kingdom,2023-08-03,2023,TV-14,30 min,"Romance, Drama",Two boys at an all-boys school develop feelings for each other.
+s59,Movie,The Half of It,Alice Wu,"Leah Lewis, Daniel Diemer",United States,2020-05-01,2020,PG-13,104 min,"Comedy, Romance",A shy student writes love letters for a classmate but falls for the same girl.
+s60,TV Show,Stranger Things 4,The Duffer Brothers,"Millie Bobby Brown, David Harbour",United States,2022-07-01,2022,TV-14,75 min,"Drama, Horror",The gang faces new horrors connected to the Upside Down.
+s61,Movie,Don't Worry Darling,Olivia Wilde,"Florence Pugh, Harry Styles",United States,2023-01-01,2023,R,123 min,"Thriller, Drama",A 1950s housewife begins to question the reality of her idyllic life.
+s62,TV Show,Big Mouth,"Nick Kroll, Andrew Goldberg","Nick Kroll, John Mulaney",United States,2023-10-20,2023,TV-MA,30 min,"Animation, Comedy",Teenagers navigate puberty with the help of Hormone Monsters.
+s63,Movie,Hubie Halloween,Steven Brill,"Adam Sandler, Kevin James",United States,2020-10-07,2020,PG-13,102 min,Comedy,A well-meaning but odd man tries to keep his town safe on Halloween.
+s64,TV Show,The Crown Season 1,Peter Morgan,"Claire Foy, Matt Smith",United Kingdom,2016-11-04,2016,TV-MA,58 min,"Drama, History",The early reign of Queen Elizabeth II as she navigates duty and family.
+s65,Movie,Fyre,Chris Smith,Documentary,United States,2019-01-18,2019,R,97 min,Documentary,The story of the disastrous Fyre Festival.
+s66,TV Show,Tiger King,"Eric Goode, Rebecca Chaiklin","Joe Exotic, Carole Baskin",United States,2020-03-20,2020,TV-MA,45 min,"Documentary, Crime",A look into the world of big cat breeders and owners in America.
+s67,Movie,The Social Dilemma,Jeff Orlowski,"Tristan Harris, Sean Parker",United States,2020-09-09,2020,PG-13,94 min,Documentary,Tech experts examine the dangerous impact of social media.
+s68,TV Show,Making a Murderer,"Laura Ricciardi, Moira Demos",Steven Avery,United States,2018-10-19,2018,TV-MA,60 min,"Documentary, Crime",A documentary series about a man convicted of murder in Wisconsin.
+s69,Movie,13th,Ava DuVernay,Documentary,United States,2016-10-07,2016,TV-MA,100 min,Documentary,An exploration of the history of racial inequality in the US.
+s70,TV Show,Queer Eye,David Collins,"Antoni Porowski, Tan France",United States,2023-12-15,2023,TV-MA,45 min,Reality,Five experts help people transform their lives.
+s71,Movie,Marriage Story 2,Noah Baumbach,"Adam Driver, Laura Dern",United States,2019-11-06,2019,R,136 min,Drama,A continuation exploring the aftermath of a difficult divorce.
+s72,TV Show,Sex/Life,Stacy Rukeyser,"Sarah Shahi, Mike Vogel",United States,2021-06-25,2021,TV-MA,45 min,"Drama, Romance",A married woman reflects on her wild past relationship.
+s73,Movie,The Kissing Booth,Vince Marcello,"Joey King, Jacob Elordi",United States,2018-05-11,2018,TV-14,105 min,"Romance, Comedy",A girl's first kiss leads to complications with her best friend's brother.
+s74,TV Show,Locke & Key,"Carlton Cuse, Meredith Averill","Darby Stanchfield, Connor Jessup",United States,2022-08-10,2022,TV-14,50 min,"Fantasy, Horror",Siblings discover magical keys in their new home.
+s75,Movie,Spiderhead,Joseph Kosinski,"Chris Hemsworth, Miles Teller",United States,2022-06-17,2022,R,106 min,"Sci-Fi, Thriller",Inmates at a state-of-the-art penitentiary are subject to drug experiments.
+s76,TV Show,Atypical,Robia Rashid,"Keir Gilchrist, Michael Rapaport",United States,2021-07-09,2021,TV-14,30 min,"Comedy, Drama",A teenager on the autism spectrum searches for independence.
+s77,Movie,Project Power,"Henry Joost, Ariel Schulman","Jamie Foxx, Joseph Gordon-Levitt",United States,2020-08-14,2020,R,113 min,"Action, Sci-Fi",A pill grants temporary superpowers but with unpredictable side effects.
+s78,TV Show,The Witcher: Blood Origin,Declan de Barra,"Michelle Yeoh, Sophia Brown",United States,2022-12-25,2022,TV-MA,240 min,Fantasy,A look at the world of The Witcher 1200 years before the original series.
+s79,Movie,Carter,Jung Byung-gil,"Joo Won, Lee Sung-jae",South Korea,2022-08-05,2022,TV-MA,132 min,"Action, Thriller",An amnesiac assassin is sent on a mission with no memory of his past.
+s80,TV Show,Alice in Borderland,Shinsuke Sato,"Kento Yamazaki, Tao Tsuchiya",Japan,2022-12-10,2022,TV-MA,50 min,"Action, Mystery",A group of friends find themselves in a parallel Tokyo full of deadly games.
+s81,Movie,The Wandering Earth II,Frant Gwo,"Andy Lau, Wu Jing",China,2023-01-22,2023,TV-14,173 min,"Sci-Fi, Action",Humanity builds giant engines to move Earth away from a dying sun.
+s82,TV Show,Kaleidoscope,Eric Garcia,"Giancarlo Esposito, Rufus Sewell",United States,2023-01-01,2023,TV-MA,45 min,"Crime, Thriller",A crew of thieves attempt a massive heist told in non-chronological order.
+s83,Movie,Luckiest Girl Alive,Mike Barker,"Mila Kunis, Finn Wittrock",United States,2022-10-07,2022,R,115 min,"Drama, Thriller",A woman confronts her traumatic past after agreeing to a documentary interview.
+s84,TV Show,Sweet Tooth,Jim Mickle,"Nonso Anozie, Christian Convery",United States,2023-04-27,2023,TV-14,50 min,"Fantasy, Drama",A hybrid boy and a wanderer journey through a post-apocalyptic world.
+s85,Movie,Purple Hearts,Elizabeth Allen Rosenbaum,"Sofia Carson, Nicholas Galitzine",United States,2022-07-29,2022,PG-13,125 min,"Romance, Drama",A struggling singer and a marine enter a marriage of convenience.
+s86,TV Show,Virgin River,Sue Tenney,"Alexandra Breckenridge, Martin Henderson",United States,2023-12-21,2023,TV-14,45 min,"Romance, Drama",A nurse practitioner moves to a small town for a fresh start.
+s87,Movie,Hocus Pocus 2,Anne Fletcher,"Bette Midler, Sarah Jessica Parker",United States,2022-09-30,2022,PG-13,105 min,"Comedy, Fantasy",Three witch sisters are resurrected in modern-day Salem.
+s88,TV Show,Manifest Final Season,Jeff Rake,"Melissa Roxburgh, Josh Dallas",United States,2023-06-02,2023,TV-14,60 min,"Mystery, Drama",The final season resolves the mystery of Flight 828.
+s89,Movie,White Noise,Noah Baumbach,"Adam Driver, Greta Gerwig",United States,2022-12-30,2022,R,136 min,"Comedy, Drama",A family confronts an environmental disaster and existential dread.
+s90,TV Show,1899,"Baran bo Odar, Jantje Friese","Emily Beecham, Aneurin Barnard",Germany,2022-11-17,2022,TV-MA,60 min,"Mystery, Sci-Fi",Immigrants on a steamship encounter a mysterious sister vessel.
+s91,Movie,Pinocchio,Robert Zemeckis,"Tom Hanks, Benjamin Evan Ainsworth",United States,2022-09-08,2022,PG,105 min,"Family, Fantasy",A wooden puppet comes to life and dreams of becoming a real boy.
+s92,TV Show,The Watcher,"Ryan Murphy, Ian Brennan","Naomi Watts, Bobby Cannavale",United States,2022-10-13,2022,TV-MA,50 min,"Mystery, Thriller",A family is terrorized by mysterious letters from a stalker known as 'The Watcher'.
+s93,Movie,Slumberland,Francis Lawrence,"Jason Momoa, Marlow Barkley",United States,2022-11-18,2022,PG,117 min,"Fantasy, Adventure",A girl ventures into a magical dream world to find her late father.
+s94,TV Show,Wednesday Season 2,Tim Burton,"Jenna Ortega, Catherine Zeta-Jones",United States,2023-01-01,2023,TV-14,45 min,"Comedy, Horror",Wednesday continues to navigate mysteries at Nevermore Academy.
+s95,Movie,Luther: The Fallen Sun,Jamie Payne,"Idris Elba, Cynthia Erivo",United Kingdom,2023-03-10,2023,R,129 min,"Crime, Thriller",A disgraced detective breaks out of prison to hunt a serial killer.
+s96,TV Show,Fubar,Nick Santora,"Arnold Schwarzenegger, Monica Barbaro",United States,2023-05-25,2023,TV-MA,50 min,"Action, Comedy",A father and daughter discover they are both undercover CIA operatives.
+s97,Movie,You People,Kenya Barris,"Jonah Hill, Eddie Murphy",United States,2023-01-27,2023,R,117 min,"Comedy, Romance",A couple navigates cultural clashes between their families before their wedding.
+s98,TV Show,Outer Banks Season 3,"Jonas Pate, Josh Pate","Chase Stokes, Madelyn Cline",United States,2023-02-23,2023,TV-MA,50 min,"Action, Adventure",The Pogues continue their hunt for treasure and adventure.
+s99,Movie,The Pale Blue Eye,Scott Cooper,"Christian Bale, Harry Melling",United States,2022-12-23,2022,R,128 min,"Mystery, Crime",A detective investigates a series of murders at West Point in 1830.
+s100,TV Show,Berlin,Alex Pina,"Pedro Alonso, Itziar Ituno",Spain,2023-12-29,2023,TV-MA,50 min,"Crime, Drama",A prequel to Money Heist following the early days of the Berlin character.
